@@ -1,0 +1,307 @@
+{
+  "meta": {
+    "title": "Viktor Zangiev — Official Website | Mentor & Legend",
+    "description": "The official website of Viktor Zangiev — Soviet freestyle wrestling champion, NJPW Tokyo Dome 1989 & WCW Starrcade 1990 pioneer, the real Red Cyclone, and mentor in Vladikavkaz."
+  },
+  "nav": {
+    "story": "Legacy",
+    "media": "Media",
+    "comic": "Graphic Novel",
+    "editions": "Cameo & Merch",
+    "mission": "Mentorship",
+    "booking": "Press & Booking"
+  },
+  "preloader": {
+    "label": "Documentary Archive"
+  },
+  "cursor": {
+    "watch": "WATCH"
+  },
+  "hero": {
+    "eyebrow": "FREESTYLE WRESTLING · NJPW 1989 · THE REAL RED CYCLONE",
+    "title": "Viktor Zangiev",
+    "subtitle": "The real man behind the global icon. Soviet champion, Tokyo Dome pioneer, and mentor to a new generation.",
+    "ctaPrimary": "Explore the Story",
+    "ctaSecondary": "Download Press Kit",
+    "stats": "186 CM · 110 KG · VLADIKAVKAZ / TOKYO",
+    "frameLabel": "PORTRAIT · 01",
+    "frameCaption": "Primary documentary portrait of Viktor Zangiev — low-key side light, editorial grain."
+  },
+  "quote": "“If my story inspires someone and helps them find purpose in life, that means everything to me. Some things matter more than money.”",
+  "quoteAuthor": "Viktor Zangiev",
+  "timeline": {
+    "eyebrow": "CHAPTER 01 — CHRONOLOGY",
+    "title": "Path of a Legend",
+    "lead": "From his first mat sessions under his father and Aslanbek Dzgoev in Ordzhonikidze to Tokyo Dome sellouts, becoming a global pop-culture prototype, and returning to teach.",
+    "verticalMarker": "軌跡",
+    "activeChapterLabel": "CHAPTER",
+    "chapters": {
+      "origins": {
+        "title": "Roots & the Dzgoev School",
+        "location": "Khabarovsk · Ordzhonikidze",
+        "body": "Born on May 26, 1962 in Khabarovsk, Viktor trained in Ordzhonikidze under Dzantemir Zangiev and the legendary coach Aslanbek Dzgoev at Dynamo. He earned the title of Soviet Master of Sports International Class, won Junior World gold in Vancouver (1981), Junior European gold in Leipzig (1982), and six RSFSR / Russian titles.",
+        "fact": "1980, 1981, 1984, 1985, 1987, 1988 — six-time RSFSR / Russian champion.",
+        "frameCaption": "Archival frame from Dynamo Ordzhonikidze — freestyle wrestling under coach Aslanbek Dzgoev."
+      },
+      "tokyo": {
+        "title": "Breakthrough in Japan",
+        "location": "Tokyo · Sumo Hall · Tokyo Dome",
+        "body": "In 1989, Antonio Inoki and NJPW signed a historic agreement with the USSR State Sports Committee. Salman Hashimikov ('Red Bull') and Viktor Zangiev ('Red Cyclone') debuted on February 22 at Ryogoku Kokugikan. In April at NJPW's first Tokyo Dome event, Viktor defeated Buzz Sawyer in the IWGP Heavyweight tournament quarterfinal and faced Shinya Hashimoto in the semifinal.",
+        "fact": "After Japanese shows, Viktor signed up to 1,000 posters a night.",
+        "frameCaption": "Sumo Hall debut and the historic IWGP tournament at Tokyo Dome (April 1989)."
+      },
+      "starrcade": {
+        "title": "Luzhniki, America & UWFi",
+        "location": "Moscow · St. Louis · Tokyo",
+        "body": "On December 31, 1989, NJPW brought its New Year's festival to Moscow's Luzhniki Arena. In December 1990, Viktor teamed with Salman Hashimikov at WCW Starrcade in St. Louis. Later in UWFi ('Bushido'), fans revered his high-amplitude suplexes, armbar escapes, and signature bridge spin around opponents.",
+        "fact": "December 16, 1990 — WCW Starrcade tag team appearance.",
+        "frameCaption": "Dynamic archival frame from the UWFi Bushido era or WCW Starrcade 1990."
+      },
+      "myth": {
+        "title": "Birth of a Global Myth",
+        "location": "1991 · Global Culture",
+        "body": "In 1991, Viktor ranked #71 in the Pro Wrestling Illustrated PWI 500. That same year, his real-life look, Soviet strength, and grappling mechanics inspired the first iconic grappler archetype in fighting-game history. While the fictional shadow toured the globe, the real man remained grounded, humble, and devoted to the mat.",
+        "fact": "Ranked #71 worldwide in the PWI 500 (1991).",
+        "frameCaption": "Editorial 1991 portrait — the real athlete behind the worldwide legend."
+      },
+      "return": {
+        "title": "A New Chapter & His Own Hall",
+        "location": "Ossetia · Moscow · Vladikavkaz",
+        "body": "In May 2022, Viktor opened his own wrestling hall in Vladikavkaz. That same year he appeared in Miyagi & Andy Panda's music video 'Silhouette' filmed in the Ossetian mountains and was honored at NFR's 20th anniversary event (November 19, 2022).",
+        "fact": "May 2022 — opening of the Vladikavkaz wrestling hall.",
+        "frameCaption": "Mountains of Ossetia, the 'Silhouette' shoot, and the Vladikavkaz hall opening."
+      },
+      "today": {
+        "title": "Mentorship & Global Rediscovery",
+        "location": "Vladikavkaz · Worldwide",
+        "body": "In January 2025, an archival post about Viktor went viral on Japanese X with over 600,000 views in just days, introducing a new generation across Japan, Europe, and North America to the real Red Cyclone. Today his focus is preserving Aslanbek Dzgoev's thinking-man's wrestling school and building the 'Little Shaolin' boarding project.",
+        "fact": "600,000+ views on a viral Japanese archival post (January 2025).",
+        "frameCaption": "Contemporary editorial frame of Viktor mentoring young wrestlers on the mat."
+      }
+    }
+  },
+  "media": {
+    "eyebrow": "CHAPTER 02 — MEDIA HUB",
+    "title": "Voice of the Legend",
+    "lead": "Long-form conversations on Soviet wrestling, late-1980s Japan, pro-wrestling backstage history, and life after the spotlight.",
+    "openYoutube": "Watch on YouTube",
+    "archivePending": "Link pending",
+    "previewHint": "Hover an episode",
+    "items": {
+      "disgusting": {
+        "title": "Disgusting Men Podcast #233",
+        "subtitle": "In-depth conversation on NJPW 1989, Antonio Inoki, and life in Tokyo.",
+        "frameCaption": "Still from Disgusting Men Podcast #233."
+      },
+      "svd": {
+        "title": "SVD PODCAST",
+        "subtitle": "Personal journey, character, and the road from Ordzhonikidze to world renown.",
+        "frameCaption": "Still from SVD PODCAST featuring Viktor Zangiev."
+      },
+      "ushataika": {
+        "title": "Ushataika (Sport-Express)",
+        "subtitle": "Sports interview on freestyle wrestling, Dzgoev's method, and pro wrestling.",
+        "frameCaption": "Still from the Sport-Express Ushataika interview."
+      },
+      "vs": {
+        "title": "VS Podcast #365",
+        "subtitle": "A master's view on modern grappling, media culture, and mentoring youth.",
+        "frameCaption": "Still from VS Podcast #365."
+      },
+      "gym": {
+        "title": "Vladikavkaz Hall Opening",
+        "subtitle": "Documentary report on the legend returning to his home mat.",
+        "frameCaption": "Reportage from the 2022 opening of Viktor Zangiev's wrestling hall."
+      }
+    }
+  },
+  "comic": {
+    "eyebrow": "CHAPTER 03 — GRAPHIC NOVEL",
+    "title": "Five-Episode Preview",
+    "lead": "A preview of the original documentary graphic novel tracing a real athlete across three eras of sport and culture. Scroll or swipe through the episodes.",
+    "dragHint": "Scroll / Swipe →",
+    "cta": "Follow Upcoming Chapters",
+    "ctaSub": "Leave a request below to be notified about print and digital chapter releases.",
+    "episodes": {
+      "ep1": {
+        "title": "The School Mat",
+        "text": "Chalk dust, coach Dzgoev's voice, and early lessons where strength always obeys the mind.",
+        "frameCaption": "Illustration: young Viktor training in Ordzhonikidze."
+      },
+      "ep2": {
+        "title": "Tokyo Lights, 1989",
+        "text": "A flight from Moscow into another universe. Fifty thousand spectators and history at Tokyo Dome.",
+        "frameCaption": "Illustration: walking under the lights in 1989 Japan."
+      },
+      "ep3": {
+        "title": "A Thousand Posters",
+        "text": "After the bell: an endless queue of Japanese fans and ink stains past midnight.",
+        "frameCaption": "Illustration: stacks of signed posters after a sold-out Japanese event."
+      },
+      "ep4": {
+        "title": "The Borrowed Name",
+        "text": "The world adored the shadow on the screen and forgot to ask the man. Calm eyes past the noise.",
+        "frameCaption": "Illustration: contrast between a global myth and the real grappler."
+      },
+      "ep5": {
+        "title": "The Next Generation",
+        "text": "The same mat forty years later. Now he stands by the edge teaching kids to keep their backs straight.",
+        "frameCaption": "Illustration: mentor with young wrestlers in Vladikavkaz."
+      }
+    }
+  },
+  "editions": {
+    "eyebrow": "CHAPTER 04 — CAMEO, AUTOGRAPHS & MERCH",
+    "title": "Tangible History",
+    "lead": "Personalized video messages, limited signed posters honoring the 1,000-poster Tokyo legend, and vintage apparel under Viktor's own brand, The Real Red Cyclone.",
+    "cameo": {
+      "tag": "PERSONAL VIDEO · $50–$150",
+      "title": "Cameo Videos & Signed Posters",
+      "description": "Custom shoutouts, birthday messages, or motivational talks for FGC fans, athletes, and friends. Plus numbered hand-signed posters inspired by the legendary post-show signing nights in Japan.",
+      "details": [
+        "Personal video message with optional English subtitles",
+        "Limited A2 archival poster with certificate of authenticity",
+        "Proceeds support youth wrestling in Vladikavkaz"
+      ],
+      "cta": "Request Video / Autograph",
+      "frameLabel": "ARCHIVE EDITION · 1000",
+      "frameCaption": "Close-up of a limited poster hand-signed by Viktor Zangiev."
+    },
+    "merch": {
+      "tag": "PRINT-ON-DEMAND · 1989–1990",
+      "title": "“The Real Red Cyclone” Collection",
+      "description": "Heavyweight vintage silhouettes inspired by the 1989–1990 Soviet–Japanese wrestling era. Clean archival typography and zero third-party gaming IP — pure real-world heritage.",
+      "details": [
+        "Heavyweight oversized tees and hoodies",
+        "Subtle nods to NJPW 1989, Sumo Hall, and UWFi",
+        "A share of every drop goes to the Foundation"
+      ],
+      "cta": "Request Drop Catalog",
+      "frameLabel": "COLLECTION · 89/90",
+      "frameCaption": "Lookbook shot of the vintage 'The Real Red Cyclone' capsule."
+    }
+  },
+  "mission": {
+    "eyebrow": "CHAPTER 05 — MENTORSHIP & FOUNDATION",
+    "title": "Little Shaolin",
+    "lead": "Preserving Aslanbek Dzgoev's intellectual wrestling school and building a supportive home where underprivileged teens gain discipline, guidance, and purpose.",
+    "paragraphs": [
+      "Opened in May 2022 in Vladikavkaz, Viktor Zangiev's hall is not a commercial gym — it is a sanctuary of quiet discipline and respect. Here wrestling teaches young people to think clearly, keep their word, and endure hardship.",
+      "The next milestone is constructing the 'Little Shaolin' sports boarding school alongside the Viktor Zangiev Charitable Foundation, funding gear, nutrition, training camps, and mentorship across the Caucasus."
+    ],
+    "pillars": [
+      {
+        "value": "1981",
+        "label": "Lineage of Aslanbek Dzgoev's school"
+      },
+      {
+        "value": "2022",
+        "label": "Active wrestling hall in Vladikavkaz"
+      },
+      {
+        "value": "∞",
+        "label": "Sport, education, and character"
+      }
+    ],
+    "cta": "Partner or Become a Patron",
+    "frameLabel": "VLADIKAVKAZ · HALL",
+    "frameCaption": "Wide architectural view of the wrestling hall in Vladikavkaz with chalk dust in morning light."
+  },
+  "booking": {
+    "eyebrow": "CHAPTER 06 — BOOKING, FGC & PRESS",
+    "title": "Appearances & Partnerships",
+    "lead": "Available as an honored guest for fighting-game majors (EVO, Red Bull Kumite, regional championships), documentary films, podcasts, and brand ambassadorships.",
+    "pressKitCta": "Open Press Kit (A4)",
+    "pressKitNote": "A single-page print-ready PDF edition with verified biography, honors, and media guidelines.",
+    "highlights": [
+      {
+        "label": "Tournaments & FGC",
+        "value": "EVO · Red Bull Kumite · Special Appearances"
+      },
+      {
+        "label": "Media & Cinema",
+        "value": "Documentaries, podcasts, music videos"
+      },
+      {
+        "label": "Base",
+        "value": "Vladikavkaz (international travel by arrangement)"
+      }
+    ],
+    "form": {
+      "heading": "Inquiry to Management",
+      "categoryLabel": "Inquiry Type",
+      "categories": {
+        "cameo": "Cameo / Autograph",
+        "booking": "Tournament & Press",
+        "sponsorship": "Sponsorship & Merch",
+        "foundation": "Little Shaolin Foundation"
+      },
+      "nameLabel": "Your Name",
+      "namePlaceholder": "Alex Mercer",
+      "emailLabel": "Email Address",
+      "emailPlaceholder": "name@company.com",
+      "organizationLabel": "Organization or Project (optional)",
+      "organizationPlaceholder": "Media outlet, tournament, or brand",
+      "messageLabel": "Request Details",
+      "messagePlaceholder": "Share your event date, format, edition request, or partnership idea...",
+      "submit": "Send Inquiry",
+      "sending": "Sending...",
+      "successTitle": "Inquiry Received",
+      "successText": "Thank you for reaching out. Viktor Zangiev's management will review your note and respond shortly.",
+      "errorText": "Could not send your inquiry. Please check the fields and try again.",
+      "validation": {
+        "nameMin": "Please enter your name (min 2 characters)",
+        "emailInvalid": "Please enter a valid email address",
+        "messageMin": "Please provide a bit more detail (min 12 characters)"
+      }
+    }
+  },
+  "pressKit": {
+    "eyebrow": "OFFICIAL PRESS KIT · 2026",
+    "title": "Viktor Zangiev",
+    "subtitle": "Freestyle wrestling champion, New Japan Pro-Wrestling and WCW pioneer, real-life prototype of the Red Cyclone, and founder of the Little Shaolin mentorship vision.",
+    "printBtn": "Print / Save as PDF",
+    "backBtn": "Back to Home",
+    "quickFactsTitle": "Profile & Key Facts",
+    "facts": [
+      { "k": "Full Name", "v": "Viktor Dzantemirovich Zangiev" },
+      { "k": "Born", "v": "May 26, 1962 — Khabarovsk, USSR" },
+      { "k": "Vital Stats", "v": "Height 186 cm · Weight 110 kg" },
+      { "k": "Club", "v": "Dynamo Ordzhonikidze" },
+      { "k": "Coaches", "v": "Aslanbek Dzgoev, Dzantemir Zangiev; Antonio Inoki & NJPW Dojo" },
+      { "k": "Base", "v": "Vladikavkaz, North Ossetia–Alania" }
+    ],
+    "achievementsTitle": "Honors & Historical Milestones",
+    "achievements": [
+      "Master of Sports of the USSR International Class (freestyle wrestling)",
+      "Junior World Champion (Vancouver, 1981) & Junior European Champion (Leipzig, 1982)",
+      "Six-time RSFSR / Russian Champion (1980, 1981, 1984, 1985, 1987, 1988)",
+      "February 22, 1989 — NJPW debut at Ryogoku Kokugikan (Sumo Hall), Tokyo",
+      "April 1989 — NJPW's first Tokyo Dome event (defeated Buzz Sawyer; semifinal vs. Shinya Hashimoto)",
+      "December 31, 1989 — NJPW New Year's festival at Luzhniki Arena, Moscow",
+      "December 16, 1990 — WCW Starrcade 1990 appearance in St. Louis",
+      "1991 — Ranked #71 in the Pro Wrestling Illustrated PWI 500",
+      "2022 — Opened Vladikavkaz wrestling hall; appeared in Miyagi & Andy Panda's 'Silhouette'; NFR 20th anniversary guest",
+      "January 2025 — 600,000+ views on a viral Japanese X archival post"
+    ],
+    "legalTitle": "Editorial & Legal Note",
+    "legalText": "Media outlets may freely reference Viktor Zangiev's real name, verified biography, and his personal brand 'The Real Red Cyclone'. Unauthorized use of third-party gaming trademarks, logos, fonts, or sprites is strictly prohibited.",
+    "contactTitle": "Management Contact",
+    "contactText": "For interviews, tournament bookings, or high-resolution photo requests, please submit an inquiry via the Booking section on the main site.",
+    "frameCaption": "Official high-resolution headshot for press and event posters."
+  },
+  "footer": {
+    "eyebrow": "OFFICIAL ARCHIVE",
+    "tagline": "The real man behind the global icon. Vladikavkaz — Tokyo.",
+    "navigation": "Sections",
+    "official": "Resources",
+    "pressKit": "Press Kit (Print Edition)",
+    "disclaimer": "Independent official website of Viktor Zangiev's personal brand. Not affiliated with or endorsed by third-party video game publishers.",
+    "copyright": "© 2026 Viktor Zangiev. All rights reserved."
+  },
+  "notFound": {
+    "eyebrow": "404 · FRAME NOT FOUND",
+    "title": "This page slipped outside the archive",
+    "cta": "Return Home"
+  }
+}

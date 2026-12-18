@@ -1,0 +1,283 @@
+@import "tailwindcss";
+@import "./tokens.css";
+
+@theme inline {
+  --color-bg-primary: var(--bg-primary);
+  --color-bg-elevated: var(--bg-elevated);
+  --color-bg-mat: var(--bg-mat);
+  --color-text-chalk: var(--text-chalk);
+  --color-text-muted: var(--text-muted);
+  --color-accent-terracotta: var(--accent-terracotta);
+  --color-accent-terracotta-hover: var(--accent-terracotta-hover);
+  --color-accent-bronze: var(--accent-bronze);
+  --font-display: var(--font-display);
+  --font-sans: var(--font-sans);
+  --font-mono: var(--font-mono);
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  background-color: var(--bg-primary);
+  color: var(--text-chalk);
+  font-family: var(--font-sans);
+  scroll-behavior: auto;
+  overflow-x: clip;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-chalk);
+  min-height: 100svh;
+  overflow-x: clip;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+html[lang="ja"] body {
+  line-height: 1.85;
+  font-feature-settings: "palt";
+}
+
+::selection {
+  background-color: var(--accent-terracotta);
+  color: var(--text-chalk);
+}
+
+/* Журнальный контейнер и 12-колоночная сетка */
+.editorial-container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin-inline: auto;
+  padding-inline: var(--gutter);
+}
+
+.editorial-grid {
+  display: grid;
+  grid-template-columns: repeat(12, minmax(0, 1fr));
+  gap: clamp(1rem, 2vw, 2rem);
+}
+
+.section-spacing {
+  padding-block: var(--section-gap);
+}
+
+/* Типографические классы */
+.font-display {
+  font-family: var(--font-display);
+}
+
+.font-mono-tabular {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--accent-bronze);
+  font-variant-numeric: tabular-nums;
+}
+
+html[lang="ja"] .eyebrow {
+  letter-spacing: 0.12em;
+}
+
+/* Японский вертикальный маркер главы (только на десктопе и для lang="ja") */
+.ja-vertical-marker {
+  display: none;
+}
+
+@media (min-width: 1024px) {
+  html[lang="ja"] .ja-vertical-marker {
+    display: inline-block;
+    writing-mode: vertical-rl;
+    text-orientation: upright;
+    color: var(--accent-bronze);
+    font-family: var(--font-display);
+    font-size: 0.78rem;
+    letter-spacing: 0.28em;
+    opacity: 0.82;
+    border-right: 1px solid var(--line-bronze);
+    padding-right: 0.65rem;
+  }
+}
+
+/* Тонкие линии */
+.hairline-t {
+  border-top: 1px solid var(--line-hairline);
+}
+
+.hairline-b {
+  border-bottom: 1px solid var(--line-hairline);
+}
+
+/* Плёночное зерно (GrainOverlay) */
+.grain-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 90;
+  pointer-events: none;
+  opacity: 0.035;
+  background-repeat: repeat;
+}
+
+/* Виньетка */
+.hero-vignette {
+  background:
+    radial-gradient(ellipse 75% 70% at 62% 38%, rgba(20, 19, 18, 0.15) 0%, rgba(20, 19, 18, 0.82) 72%, rgba(20, 19, 18, 0.96) 100%),
+    linear-gradient(180deg, rgba(20, 19, 18, 0.72) 0%, rgba(20, 19, 18, 0.12) 32%, rgba(20, 19, 18, 0.84) 84%, #141312 100%);
+}
+
+/* Кнопки с заливкой снизу вверх */
+.editorial-btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.65rem;
+  padding: 0.95rem 1.8rem;
+  border-radius: 1px;
+  border: 1px solid var(--line-bronze);
+  background: transparent;
+  color: var(--text-chalk);
+  font-family: var(--font-mono);
+  font-size: 0.76rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  overflow: hidden;
+  transition: color 0.45s var(--ease-editorial), border-color 0.45s var(--ease-editorial);
+  cursor: pointer;
+}
+
+.editorial-btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-color: var(--accent-terracotta);
+  transform: translateY(102%);
+  transition: transform 0.5s var(--ease-editorial);
+  z-index: 0;
+}
+
+.editorial-btn > span,
+.editorial-btn > svg {
+  position: relative;
+  z-index: 1;
+}
+
+.editorial-btn:hover::before,
+.editorial-btn:focus-visible::before {
+  transform: translateY(0%);
+}
+
+.editorial-btn:hover,
+.editorial-btn:focus-visible {
+  border-color: var(--accent-terracotta);
+  outline: none;
+}
+
+.editorial-btn--solid {
+  background-color: var(--accent-terracotta);
+  border-color: var(--accent-terracotta);
+}
+
+.editorial-btn--solid::before {
+  background-color: var(--accent-terracotta-hover);
+}
+
+.editorial-btn--solid:hover,
+.editorial-btn--solid:focus-visible {
+  border-color: var(--accent-terracotta-hover);
+}
+
+/* Кастомный курсор только для мыши/трекпада */
+@media (pointer: fine) {
+  body.has-custom-cursor {
+    cursor: none;
+  }
+
+  body.has-custom-cursor a,
+  body.has-custom-cursor button,
+  body.has-custom-cursor input,
+  body.has-custom-cursor textarea,
+  body.has-custom-cursor select {
+    cursor: none;
+  }
+}
+
+/* Печатная версия пресс-кита (@media print) */
+@media print {
+  @page {
+    size: A4;
+    margin: 12mm;
+  }
+
+  html,
+  body {
+    background: #ffffff !important;
+    color: #141312 !important;
+    font-size: 10pt !important;
+    line-height: 1.45 !important;
+  }
+
+  .grain-overlay,
+  .no-print,
+  header,
+  footer,
+  .custom-cursor-layer,
+  .preloader-layer {
+    display: none !important;
+  }
+
+  .print-only-sheet {
+    background: #ffffff !important;
+    color: #141312 !important;
+    padding: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .print-only-sheet * {
+    color: #141312 !important;
+    border-color: #c8c0b4 !important;
+    background: transparent !important;
+    box-shadow: none !important;
+  }
+
+  .print-accent {
+    color: #8b2022 !important;
+  }
+
+  a[href]::after {
+    content: none !important;
+  }
+}
+
+/* Снижение анимации */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Скрытие скроллбара у горизонтального слайдера на мобильных */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

@@ -1,0 +1,39 @@
+:root {
+  /* Фоны и поверхности */
+  --bg-primary: #141312;          /* Тёплый угольный (основной фон) */
+  --bg-elevated: #1c1a18;         /* Карточки, дроверы, модальные окна */
+  --bg-mat: #241918;              /* Глубокий оттенок борцовского ковра */
+
+  /* Типографика */
+  --text-chalk: #ede8df;          /* Цвет борцовской магнезии / мела */
+  --text-muted: #9c9488;          /* Вторичный текст, подписи, даты */
+  --text-faint: rgba(237, 232, 223, 0.35);
+
+  /* Акценты */
+  --accent-terracotta: #9e2a2b;   /* Терракотово-бордовый цвет ковра */
+  --accent-terracotta-hover: #b83335;
+  --accent-bronze: #a68a64;       /* Матовая бронза (медали, линии, номера глав) */
+
+  /* Разделители */
+  --line-hairline: rgba(237, 232, 223, 0.14);
+  --line-bronze: rgba(166, 138, 100, 0.35);
+
+  /* Ритм секций */
+  --section-gap: clamp(6rem, 12vw, 11rem);
+  --container-max: 1440px;
+  --gutter: clamp(1.25rem, 3.5vw, 3.5rem);
+
+  /* Кривые анимации */
+  --ease-editorial: cubic-bezier(0.19, 1, 0.22, 1);
+  --ease-mask: cubic-bezier(0.77, 0, 0.175, 1);
+
+  /* Ссылки на шрифты по умолчанию (переопределяются на <html lang=...>) */
+  --font-display: var(--font-cormorant), "Cormorant Garamond", Georgia, serif;
+  --font-sans: var(--font-manrope), "Manrope", system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains), "JetBrains Mono", ui-monospace, monospace;
+}
+
+html[lang="ja"] {
+  --font-display: var(--font-shippori), "Shippori Mincho", Georgia, serif;
+  --font-sans: var(--font-noto-jp), "Noto Sans JP", "Hiragino Sans", sans-serif;
+}
